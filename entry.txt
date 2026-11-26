@@ -1,0 +1,1 @@
+All my tests are green because the app never actually starts — it's a fire drill where nobody leaves the building.
